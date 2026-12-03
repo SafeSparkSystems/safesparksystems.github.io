@@ -5,24 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SafeSpark Systems — Embedded EV Control &amp; Fleet Software</title>
   <meta name="description" content="SafeSpark Systems designs and validates embedded VCU & BMS control systems for OEMs and develops fleet and depot software for EV operators.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='10' fill='%23111827'/%3E%3Cpolygon points='22,6 36,14 36,30 22,38 8,30 8,14' fill='%2306B6D4'/%3E%3Cpolygon points='26,10 15,23 21,23 18,34 29,21 23,21' fill='%23111827'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="logo.png">
   <style>
     :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --card: #162033;
-      --border: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --cyan: #06b6d4;
-      --amber: #f59e0b;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --navy: #022757;
+      --navy-deep: #011b3d;
+      --muted: #475569;
+      --teal: #00c48c;
+      --teal-dark: #009e70;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background: radial-gradient(circle at top right, rgba(6, 182, 212, 0.14), transparent 45%), var(--bg);
-      color: var(--text);
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      color: var(--navy);
       line-height: 1.6;
       min-height: 100vh;
       display: flex;
@@ -35,42 +36,50 @@
       padding: 0 24px;
     }
     header {
-      padding: 28px 0;
+      background: #ffffff;
+      padding: 20px 0;
       border-bottom: 1px solid var(--border);
     }
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 14px;
       text-decoration: none;
       color: inherit;
+    }
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      display: block;
     }
     .brand-name {
       font-size: 22px;
       font-weight: 800;
       letter-spacing: -0.3px;
       line-height: 1.1;
+      color: var(--navy);
     }
     .brand-sub {
       font-size: 10px;
       font-weight: 700;
       letter-spacing: 4px;
-      color: var(--cyan);
+      color: var(--teal-dark);
       text-transform: uppercase;
     }
     main {
       flex: 1;
-      padding: 72px 0 64px;
+      padding: 64px 0 64px;
     }
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 12px;
+      padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(6, 182, 212, 0.12);
-      border: 1px solid rgba(6, 182, 212, 0.3);
-      color: var(--cyan);
+      background: rgba(0, 196, 140, 0.12);
+      border: 1px solid rgba(0, 196, 140, 0.35);
+      color: var(--navy);
       font-size: 13px;
       font-weight: 600;
       margin-bottom: 20px;
@@ -79,7 +88,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: var(--amber);
+      background: var(--teal);
     }
     h1 {
       font-size: clamp(32px, 5vw, 48px);
@@ -87,6 +96,7 @@
       letter-spacing: -0.8px;
       margin: 0 0 18px;
       max-width: 720px;
+      color: var(--navy);
     }
     .lead {
       font-size: 18px;
@@ -98,26 +108,27 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
-      margin-bottom: 48px;
+      margin-bottom: 44px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 28px;
+      box-shadow: 0 4px 16px rgba(2, 39, 87, 0.04);
     }
     .card-kicker {
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
-      color: var(--cyan);
+      color: var(--teal-dark);
       margin-bottom: 10px;
     }
     .card h2 {
       font-size: 20px;
       margin: 0 0 10px;
-      color: var(--text);
+      color: var(--navy);
     }
     .card p {
       margin: 0;
@@ -125,10 +136,10 @@
       font-size: 15px;
     }
     .cta-box {
-      background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(245, 158, 11, 0.08));
-      border: 1px solid var(--border);
+      background: var(--navy);
+      color: #ffffff;
       border-radius: 14px;
-      padding: 28px;
+      padding: 28px 32px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -138,24 +149,29 @@
     .cta-box h3 {
       margin: 0 0 4px;
       font-size: 18px;
+      color: #ffffff;
     }
     .cta-box p {
       margin: 0;
-      color: var(--muted);
+      color: #cbd5e1;
       font-size: 14px;
     }
     .pill {
       display: inline-block;
-      padding: 10px 18px;
+      padding: 10px 20px;
       border-radius: 8px;
-      background: var(--cyan);
-      color: #0b1120;
+      background: var(--teal);
+      color: var(--navy-deep);
       font-weight: 700;
       font-size: 14px;
       text-decoration: none;
     }
+    .pill:hover {
+      background: #14d89f;
+    }
     footer {
       border-top: 1px solid var(--border);
+      background: #ffffff;
       padding: 24px 0;
       color: var(--muted);
       font-size: 13px;
@@ -172,17 +188,7 @@
   <header>
     <div class="container">
       <a class="brand" href="#">
-        <svg width="42" height="42" viewBox="0 0 124 124" aria-hidden="true">
-          <defs>
-            <clipPath id="hex-clip"><polygon points="62,12 104,36 104,84 62,108 20,84 20,36"/></clipPath>
-          </defs>
-          <g clip-path="url(#hex-clip)">
-            <polygon points="16,8 76,8 65,58 81,58 52,114 16,114" fill="#1e293b"/>
-            <polygon points="76,8 108,8 108,114 52,114 63,62 43,62" fill="#06B6D4"/>
-            <polygon points="72,20 43,62 59,62 52,100 81,58 65,58" fill="#F59E0B"/>
-          </g>
-          <polygon points="62,12 104,36 104,84 62,108 20,84 20,36" fill="none" stroke="#06B6D4" stroke-width="3" stroke-linejoin="round"/>
-        </svg>
+        <img class="brand-logo" src="logo.png" alt="SafeSpark Systems logo">
         <div>
           <div class="brand-name">SafeSpark</div>
           <div class="brand-sub">Systems</div>
