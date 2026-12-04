@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SafeSpark Systems — Embedded EV Control &amp; Fleet Software</title>
-  <meta name="description" content="SafeSpark Systems designs and validates embedded VCU & BMS control systems for OEMs and develops fleet and depot software for EV operators.">
+  <meta name="description" content="SafeSpark Systems designs and validates embedded VCU & BMS control systems for energy efficient and safe electric vehicles, and develops fleet management software for depot operations, inventory, and fleet maintenance.">
   <link rel="icon" type="image/png" href="logo.png">
   <style>
     :root {
@@ -69,7 +69,27 @@
     }
     main {
       flex: 1;
-      padding: 64px 0 64px;
+    }
+    .hero-section {
+      padding: 64px 0 56px;
+      background-color: #ffffff;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.84) 48%, rgba(255, 255, 255, 0.12) 100%),
+        url("bg-fleet.png");
+      background-repeat: no-repeat;
+      background-position: right center;
+      background-size: cover;
+      border-bottom: 1px solid var(--border);
+    }
+    .solutions-section {
+      padding: 52px 0 64px;
+      background-color: #f8fafc;
+      background-image:
+        linear-gradient(180deg, rgba(248, 250, 252, 0.82) 0%, rgba(248, 250, 252, 0.72) 55%, rgba(248, 250, 252, 0.92) 100%),
+        url("bg-cells.png");
+      background-repeat: no-repeat;
+      background-position: right center;
+      background-size: cover;
     }
     .badge {
       display: inline-flex;
@@ -95,14 +115,14 @@
       line-height: 1.15;
       letter-spacing: -0.8px;
       margin: 0 0 18px;
-      max-width: 720px;
+      max-width: 680px;
       color: var(--navy);
     }
     .lead {
       font-size: 18px;
       color: var(--muted);
-      max-width: 680px;
-      margin: 0 0 48px;
+      max-width: 620px;
+      margin: 0;
     }
     .grid {
       display: grid;
@@ -111,11 +131,12 @@
       margin-bottom: 44px;
     }
     .card {
-      background: var(--card);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(6px);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 28px;
-      box-shadow: 0 4px 16px rgba(2, 39, 87, 0.04);
+      box-shadow: 0 4px 16px rgba(2, 39, 87, 0.05);
     }
     .card-kicker {
       font-size: 12px;
@@ -198,48 +219,54 @@
   </header>
 
   <main>
-    <div class="container">
-      <div class="badge"><span class="dot"></span> Powering the vehicle. Connecting the fleet.</div>
-      <h1>Embedded EV control &amp; connected fleet software.</h1>
-      <p class="lead">
-        SafeSpark Systems designs and validates embedded vehicle and battery control systems that help
-        manufacturers build safe, reliable electric vehicles—and develops fleet and depot software that
-        keeps commercial EVs charged, connected, and ready for service.
-      </p>
+    <section class="hero-section">
+      <div class="container">
+        <div class="badge"><span class="dot"></span> Powering the vehicle. Connecting the fleet.</div>
+        <h1>Embedded EV control &amp; connected fleet software.</h1>
+        <p class="lead">
+          SafeSpark Systems designs and validates embedded vehicle and battery control systems that help
+          manufacturers build energy efficient and safe electric vehicles&mdash;and develops fleet management
+          software to efficiently manage depot operations, inventory and fleet maintenance.
+        </p>
+      </div>
+    </section>
 
-      <div class="grid">
-        <section class="card">
-          <div class="card-kicker">For Vehicle Manufacturers</div>
-          <h2>Embedded Control Systems (VCU &amp; BMS)</h2>
-          <p>
-            Safety-focused architecture, embedded firmware, and hardware-in-the-loop validation for
-            Vehicle Control Units and Battery Management Systems—engineered for production EV reliability.
-          </p>
-        </section>
+    <section class="solutions-section">
+      <div class="container">
+        <div class="grid">
+          <section class="card">
+            <div class="card-kicker">For Vehicle Manufacturers</div>
+            <h2>Embedded Control Systems (VCU &amp; BMS)</h2>
+            <p>
+              Safety-focused architecture, embedded firmware, and hardware-in-the-loop validation for
+              Vehicle Control Units and Battery Management Systems—engineered for production EV reliability.
+            </p>
+          </section>
 
-        <section class="card">
-          <div class="card-kicker">For Fleet &amp; Depot Operators</div>
-          <h2>Fleet &amp; Depot Software</h2>
-          <p style="font-weight:700;color:var(--navy);margin-bottom:8px;">
-            Smarter depot operations. Better fleet oversight.
-          </p>
-          <p>
-            SafeSpark&rsquo;s Depot Management System brings bus maintenance and daily operations
-            together in one easy-to-use platform. Manage job cards, inspections, parts inventory,
-            trip rosters, and vehicle departures and returns&mdash;with role-based access and
-            traceable records that help teams stay coordinated and make informed decisions.
-          </p>
+          <section class="card">
+            <div class="card-kicker">For Fleet &amp; Depot Operators</div>
+            <h2>Fleet &amp; Depot Software</h2>
+            <p style="font-weight:700;color:var(--navy);margin-bottom:8px;">
+              Smarter depot operations. Better fleet oversight.
+            </p>
+            <p>
+              SafeSpark&rsquo;s Depot Management System brings bus maintenance and daily operations
+              together in one easy-to-use platform. Manage job cards, inspections, parts inventory,
+              trip rosters, and vehicle departures and returns&mdash;with role-based access and
+              traceable records that help teams stay coordinated and make informed decisions.
+            </p>
+          </section>
+        </div>
+
+        <section class="cta-box">
+          <div>
+            <h3>Full website launching soon</h3>
+            <p>Connect with SafeSpark Systems for EV embedded engineering and Fleet Management software inquiries.</p>
+          </div>
+          <a class="pill" href="mailto:contact@safesparksystems.com">Get in touch</a>
         </section>
       </div>
-
-      <section class="cta-box">
-        <div>
-          <h3>Full website launching soon</h3>
-          <p>Connect with SafeSpark Systems for EV embedded engineering and Fleet Management software inquiries.</p>
-        </div>
-        <a class="pill" href="mailto:contact@safesparksystems.com">Get in touch</a>
-      </section>
-    </div>
+    </section>
   </main>
 
   <footer>
