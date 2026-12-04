@@ -44,8 +44,17 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      justify-content: flex-start;
+      gap: 20px;
+    }
+    .tagline {
+      padding-left: 20px;
+      border-left: 2px solid var(--border);
+      color: var(--navy);
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      line-height: 1.3;
     }
     .brand {
       display: inline-flex;
@@ -254,7 +263,7 @@
           <div class="brand-sub">Systems</div>
         </div>
       </a>
-      <div class="badge"><span class="dot"></span> Powering the vehicle. Connecting the fleet.</div>
+      <div class="tagline">Powering the vehicle. Connecting the fleet.</div>
     </div>
   </header>
 
