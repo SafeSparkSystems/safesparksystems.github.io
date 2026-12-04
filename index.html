@@ -40,6 +40,13 @@
       padding: 20px 0;
       border-bottom: 1px solid var(--border);
     }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
     .brand {
       display: inline-flex;
       align-items: center;
@@ -134,7 +141,6 @@
       color: var(--navy);
       font-size: 13px;
       font-weight: 600;
-      margin-bottom: 20px;
     }
     .dot {
       width: 8px;
@@ -206,8 +212,9 @@
     }
     .cta-box p {
       margin: 0;
-      color: #cbd5e1;
-      font-size: 14px;
+      color: #f8fafc;
+      font-size: 16px;
+      font-weight: 500;
     }
     .pill {
       display: inline-block;
@@ -239,7 +246,7 @@
 </head>
 <body>
   <header>
-    <div class="container">
+    <div class="container header-inner">
       <a class="brand" href="#">
         <img class="brand-logo" src="logo.png" alt="SafeSpark Systems logo">
         <div>
@@ -247,6 +254,7 @@
           <div class="brand-sub">Systems</div>
         </div>
       </a>
+      <div class="badge"><span class="dot"></span> Powering the vehicle. Connecting the fleet.</div>
     </div>
   </header>
 
@@ -254,7 +262,6 @@
     <section class="hero-section">
       <div class="container">
         <div class="hero-inner">
-          <div class="badge"><span class="dot"></span> Powering the vehicle. Connecting the fleet.</div>
           <h1>Embedded EV control &amp; connected fleet software.</h1>
           <p class="lead">
             SafeSpark Systems designs and validates embedded vehicle and battery control systems that help
@@ -293,10 +300,7 @@
         </div>
 
         <section class="cta-box">
-          <div>
-            <h3>Full website launching soon</h3>
-            <p>Connect with SafeSpark Systems for EV embedded engineering and Fleet Management software inquiries.</p>
-          </div>
+          <p>Connect with SafeSpark Systems for EV embedded engineering and Fleet Management software inquiries.</p>
           <a class="pill" href="mailto:contact@safesparksystems.com">Get in touch</a>
         </section>
       </div>
